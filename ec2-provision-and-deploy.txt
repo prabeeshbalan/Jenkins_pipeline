@@ -5,8 +5,8 @@ pipeline {
     environment {
         AWS_ACCESS_KEY_ID = "Dummy_Secret"
         AWS_SECRET_ACCESS_KEY = "Dummy_Secret"
-        githubuser = "prabeeshbalan"
-        githubpassword = "Dummy_Token"
+        githubuser = "enter our githubusername"
+        githubpassword = "enter your githubpassword"
     }
     
     stages {
